@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ODDAWURLD | Next-Gen Gadgets</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Yellowtail&family=Kaushan+Script&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ============ SECTION 1: HEADER ============ -->
+    <header class="site-header" id="top">
+      <div class="container">
+        <a href="#top" class="logo">ODDAWURLD</a>
+
+        <div class="nav-row">
+          <nav class="nav-pill" aria-label="Main navigation">
+            <a href="#top" class="nav-link active" aria-label="Home">
+              <svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+                <path d="M3 11.5 12 4l9 7.5" />
+                <path d="M5.5 10v9.5h13V10" />
+              </svg>
+              <span>Home</span>
+            </a>
+            <a href="#shop" class="nav-link">Shop</a>
+            <a href="#new-arrivals" class="nav-link">New Arrivals</a>
+            <a href="#collections" class="nav-link">Collections</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#contact" class="nav-link">Contact</a>
+          </nav>
+
+          <div class="nav-actions">
+            <button class="icon-btn cart-btn" aria-label="Cart">
+              <svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+                <path d="M5 8h14l-1 12H6L5 8Z" />
+                <path d="M9 8V6.5a3 3 0 0 1 6 0V8" />
+              </svg>
+              <span class="cart-count" id="cartCount">0</span>
+            </button>
+            <button class="icon-btn" aria-label="Wishlist">
+              <svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+                <path
+                  d="M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.6 4.3 4.3 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10Z"
+                />
+              </svg>
+            </button>
+            <button class="icon-btn" aria-label="Account">
+              <svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+                <circle cx="12" cy="8.5" r="3.5" />
+                <path d="M5 20c.6-3.6 3.5-5.5 7-5.5s6.4 1.9 7 5.5" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- ============ SECTION 2: HERO ============ -->
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Next-Gen Gadgets</p>
+            <h1>
+              Power Up<br />
+              Your <span class="script">World.</span>
+            </h1>
+            <p class="hero-sub">
+              Smart. Sleek. Reliable.<br />Gadgets that keep you ahead.
+            </p>
+
+            <div class="hero-cta">
+              <a href="#shop" class="btn btn-lime">
+                Shop Now
+                <svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+                  <path d="M4 12h16" />
+                  <path d="m14 6 6 6-6 6" />
+                </svg>
+              </a>
+              <a href="#video" class="watch">
+                <span class="play-circle">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M8 5.5v13l11-6.5-11-6.5Z" />
+                  </svg>
+                </span>
+                <span class="watch-text"
+                  ><strong>Watch Collection</strong
+                  ><small>Play video</small></span
+                >
+              </a>
+            </div>
+
+            <ul class="perks">
+              <li>
+                <span class="perk-icon"
+                  ><svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+                    <path d="M5 19c0-8 5-13 14-14 0 9-5 14-13 14" />
+                    <path d="M5 19c2-4 5-7 9-9" /></svg
+                ></span>
+                <span><strong>Premium</strong><small>Quality</small></span>
+              </li>
+              <li>
+                <span class="perk-icon"
+                  ><svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+                    <path
+                      d="M12 3 5 6v5.5c0 4.3 3 7.6 7 9.5 4-1.9 7-5.2 7-9.5V6l-7-3Z"
+                    />
+                    <path d="m9 12 2.2 2.2L15 10" /></svg
+                ></span>
+                <span><strong>1 Year</strong><small>Warranty</small></span>
+              </li>
+              <li>
+                <span class="perk-icon"
+                  ><svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+                    <path d="M3 6.5h11V16H3z" />
+                    <path d="M14 9.5h4l3 3V16h-7z" />
+                    <circle cx="7" cy="17.5" r="1.6" />
+                    <circle cx="17" cy="17.5" r="1.6" /></svg
+                ></span>
+                <span
+                  ><strong>Free Shipping</strong
+                  ><small>On Orders $50+</small></span
+                >
+              </li>
+              <li>
+                <span class="perk-icon"
+                  ><svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+                    <rect x="5" y="10.5" width="14" height="9.5" rx="2" />
+                    <path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5" /></svg
+                ></span>
+                <span><strong>Secure</strong><small>Payments</small></span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="hero-visual">
+            <div class="ring"></div>
+            <div class="leaf-glow"></div>
+            <!-- Replace with your own image: images/headphones.png (transparent PNG works best) -->
+            <img
+              src="assets/images/headphones png.png"
+              alt="Premium olive-green over-ear headphones"
+              class="hero-img"
+            />
+            <div class="podium"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ SECTION 3: SHOP BY CATEGORY (next) ============ -->
+
+      <section class="categories" id="shop">
+        <div class="container">
+          <div class="section-head">
+            <h2>Shop By Category</h2>
+            <span class="head-line"></span>
+            <a href="#collections" class="view-all">
+              View All Categories
+              <span class="circle-arrow">
+                <svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+                  <path d="M5 12h14" />
+                  <path d="m13 6 6 6-6 6" />
+                </svg>
+              </span>
+            </a>
+          </div>
+
+          <div class="cat-grid">
+            <a href="#" class="cat-card">
+              <img src="assets/images/earbuds.png" alt="Wireless earbuds" />
+              <div class="cat-info">
+                <h3>Audio</h3>
+                <span class="cat-link"
+                  >Shop Now
+                  <svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+                    <path d="M5 12h14" />
+                    <path d="m13 6 6 6-6 6" />
+                  </svg>
+                </span>
+              </div>
+            </a>
+
+            <a href="#" class="cat-card">
+              <img src="assets/images/watch.png" alt="Smartwatch" />
+              <div class="cat-info">
+                <h3>Smartwatches</h3>
+                <span class="cat-link"
+                  >Shop Now
+                  <svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+                    <path d="M5 12h14" />
+                    <path d="m13 6 6 6-6 6" />
+                  </svg>
+                </span>
+              </div>
+            </a>
+
+            <a href="#" class="cat-card">
+              <img src="assets\images\phones.png" alt="Smartphone" />
+              <div class="cat-info">
+                <h3>Phones</h3>
+                <span class="cat-link"
+                  >Shop Now
+                  <svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+                    <path d="M5 12h14" />
+                    <path d="m13 6 6 6-6 6" />
+                  </svg>
+                </span>
+              </div>
+            </a>
+
+            <a href="#" class="cat-card">
+              <img src="assets\images\powebank.png" alt="Power bank" />
+              <div class="cat-info">
+                <h3>Accessories</h3>
+                <span class="cat-link"
+                  >Shop Now
+                  <svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+                    <path d="M5 12h14" />
+                    <path d="m13 6 6 6-6 6" />
+                  </svg>
+                </span>
+              </div>
+            </a>
+
+            <a href="#" class="cat-card">
+              <img
+                src="assets\images\game controller.png"
+                alt="Game controller"
+              />
+              <div class="cat-info">
+                <h3>Gaming</h3>
+                <span class="cat-link"
+                  >Shop Now
+                  <svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+                    <path d="M5 12h14" />
+                    <path d="m13 6 6 6-6 6" />
+                  </svg>
+                </span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ SECTION 4: NEW ARRIVAL BANNER (next) ============ -->
+      <!-- ============ SECTION 4: NEW ARRIVAL BANNER ============ -->
+      <section class="arrival" id="new-arrivals">
+        <div class="container">
+          <div class="arrival-card">
+            <div class="arrival-visual">
+              <div class="a-leaves"></div>
+              <div class="a-ring"></div>
+              <div class="a-podium"></div>
+              <img
+                src="assets\images\earpords.png"
+                alt="White wireless earbuds with charging case"
+                class="a-img"
+              />
+            </div>
+
+            <div class="arrival-copy">
+              <p class="arrival-eyebrow">New Arrival</p>
+              <h2 class="arrival-title">
+                <span class="line">Small Size.</span>
+                <span class="line"
+                  >Big <span class="perf">Performance.</span></span
+                >
+              </h2>
+              <p class="arrival-sub">Experience sound like never before.</p>
+              <a href="#shop" class="btn btn-lime">
+                Shop Now
+                <svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+                  <path d="M4 12h16" />
+                  <path d="m14 6 6 6-6 6" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

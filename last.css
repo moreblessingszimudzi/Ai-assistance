@@ -1,0 +1,193 @@
+/* Main banner */
+.product-banner {
+  width: 100%;
+  min-height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+
+  background:
+    radial-gradient(
+      circle at 28% 45%,
+      rgba(116, 155, 91, 0.35),
+      transparent 35%
+    ),
+    linear-gradient(110deg, #102c23, #061c18 65%, #031510);
+
+  border: 1px solid #29483a;
+  border-radius: 14px;
+
+  overflow: hidden;
+  position: relative;
+  padding: 25px 5%;
+  box-sizing: border-box;
+}
+
+/* Product image area */
+.product-image {
+  width: 45%;
+  height: 250px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  position: relative;
+}
+
+/* Glowing circle */
+.glow-circle {
+  position: absolute;
+
+  width: 230px;
+  height: 230px;
+
+  border: 1px solid rgba(192, 220, 119, 0.55);
+  border-radius: 50%;
+
+  box-shadow:
+    0 0 25px rgba(174, 215, 105, 0.12),
+    inset 0 0 25px rgba(174, 215, 105, 0.08);
+}
+
+/* Earbuds image */
+.earbuds {
+  width: 85%;
+  max-width: 280px;
+  height: auto;
+
+  object-fit: contain;
+
+  position: relative;
+  z-index: 2;
+
+  filter: drop-shadow(0 12px 12px rgba(0, 0, 0, 0.4));
+}
+
+/* Text content */
+.product-content {
+  width: 50%;
+  color: white;
+  z-index: 2;
+}
+
+.new-arrival {
+  display: block;
+
+  color: #b8e65c;
+
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 4px;
+
+  margin-bottom: 15px;
+}
+
+/* Heading */
+.product-content h1 {
+  font-size: clamp(28px, 4vw, 48px);
+  line-height: 1.15;
+
+  font-weight: 700;
+  margin: 0 0 15px;
+}
+
+.product-content h1 span {
+  color: #b8e65c;
+  font-family: cursive;
+  font-style: italic;
+}
+
+/* Description */
+.product-content p {
+  color: #b9c5bf;
+  font-size: 15px;
+
+  margin-bottom: 25px;
+}
+
+/* Shop button */
+.shop-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+
+  padding: 12px 25px;
+
+  background: #b9ed59;
+  color: #142016;
+
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 800;
+
+  border-radius: 30px;
+
+  transition: 0.3s ease;
+}
+
+.shop-button:hover {
+  background: #d0ff79;
+  transform: translateY(-3px);
+}
+
+.shop-button span {
+  font-size: 20px;
+}
+
+/* Tablet and mobile */
+@media (max-width: 768px) {
+  .product-banner {
+    min-height: auto;
+    padding: 30px 20px;
+
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .product-image {
+    width: 100%;
+    height: 220px;
+  }
+
+  .glow-circle {
+    width: 190px;
+    height: 190px;
+  }
+
+  .earbuds {
+    max-width: 230px;
+  }
+
+  .product-content {
+    width: 100%;
+  }
+
+  .product-content h1 {
+    font-size: 32px;
+  }
+
+  .new-arrival {
+    font-size: 11px;
+  }
+
+  .product-content p {
+    font-size: 14px;
+  }
+}
+
+/* Small phones */
+@media (max-width: 400px) {
+  .product-banner {
+    padding: 20px 12px;
+  }
+
+  .product-image {
+    height: 190px;
+  }
+
+  .product-content h1 {
+    font-size: 27px;
+  }
+}
