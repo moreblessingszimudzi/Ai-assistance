@@ -1081,3 +1081,32 @@ button {
   opacity: 1;
   transform: none;
 }
+/* =========================================================
+   HERO FIX: remove the box around the headphones
+   ========================================================= */
+.hero-img {
+  width: 92%;
+  max-width: none;
+  margin-top: -6%;
+  filter: none;
+  -webkit-mask-image: radial-gradient(
+    ellipse 50% 50% at 50% 50%,
+    #000 52%,
+    transparent 98%
+  );
+  mask-image: radial-gradient(
+    ellipse 50% 50% at 50% 50%,
+    #000 52%,
+    transparent 98%
+  );
+}
+
+.ring {
+  z-index: 1;
+}
+.podium {
+  z-index: 1;
+}
+.hero-img {
+  z-index: 2;
+}
